@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RAG Homework — AI Engineering Buildcamp
 
 A full RAG (Retrieval-Augmented Generation) pipeline built over Allen Downey's "Think" series books (Green Tea Press).
@@ -60,3 +61,7 @@ python run_all.py
 | Q4 — Top result book for "python function definition" | Think Python |
 | Q5 — Input tokens for RAG query | ~8,889 |
 | Q6 — Extra tokens with structured output | ~424 |
+=======
+# Homework-1-RAG-Books-for-AI-Engineering-Buildcamp-from-RAG-to-Agents-Cohort-3
+Just finished the RAG module: - Processed all Allen B. Downey's books - Extracted markdown with markitdown - Chunked documents for retrieval - Built a full RAG pipeline
+>>>>>>> a8d06b5acb2f48c149ba4def756d6ccd955dd486
