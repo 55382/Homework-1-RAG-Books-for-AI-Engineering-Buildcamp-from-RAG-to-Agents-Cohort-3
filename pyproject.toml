@@ -1,0 +1,13 @@
+[project]
+name = "rag-homework"
+version = "0.1.0"
+description = "RAG pipeline homework — AI Engineering Buildcamp"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "markitdown[pdf]",
+    "gitsource",
+    "minsearch",
+    "openai>=1.0",
+    "pydantic>=2.0",
+]
